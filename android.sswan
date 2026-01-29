@@ -1,0 +1,8 @@
+{
+  "uuid": "1a6973e7-727a-444f-a09b-ffd06a0352ce",
+  "name": "Ancient VPN (noobsavers.ru)",
+  "type": "ikev2-eap",
+  "remote": {
+    "addr": "noobsavers.ru"
+  }
+}
